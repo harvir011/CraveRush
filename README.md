@@ -2,130 +2,111 @@
 
 # 🍔 CraveRush
 
-### Your cravings. One click away. ⚡
+### Hot, fresh & instant cravings delivered.
 
-Discover food, explore restaurants, and enjoy a simple ordering experience.
+Explore the menu. Find a restaurant. Build your bag. Enjoy the rush.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Explore_CraveRush-FF6B35?style=for-the-badge)](https://crave-rush.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/harvir011/CraveRush)
+[![Live demo](https://img.shields.io/badge/Explore_the_live_demo-FF5A36?style=for-the-badge&logo=vercel&logoColor=white)](https://crave-rush.vercel.app/)
+[![GitHub](https://img.shields.io/badge/View_source-1F241D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harvir011/CraveRush)
 
 <br>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Discover. Choose. Crave. Rush.**
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 </div>
 
 ---
 
-## ✨ About
+<p align="center">
+  <img src="docs/screenshots/home-desktop.png" alt="CraveRush homepage showing the food delivery hero" width="100%">
+</p>
 
-**CraveRush** is a responsive food ordering frontend built with HTML, CSS, and JavaScript. It brings food discovery, restaurant browsing, cart management, and a simulated checkout into one easy-to-use experience.
+## The experience
 
-The project focuses on engaging design and practical JavaScript features, including DOM updates, browser storage, form validation, and asynchronous operations.
+**CraveRush** is an interactive food ordering demo with a warm, food-first design. Browse restaurants and dishes, filter the catalog, save a cart, and take an order through a simulated checkout. The site also includes reviews, order history, and a visual tracking experience.
 
-> CraveRush is a frontend demonstration. It does not process real payments or place orders with restaurants.
+The current Vite/React entry point hosts the original multi-page experience in a same-origin frame. The pages and their JavaScript live in `public/legacy/`, where the cart, forms, theme, and browser storage work together.
 
-## 🍕 What you can explore
+## 📸 Screenshots
 
-| Feature | Experience |
-| --- | --- |
-| 🍽️ Food discovery | Browse menu items and restaurant options |
-| 🔍 Search and filters | Find food more easily |
-| 🛒 Shopping cart | Add items and manage your selection |
-| 💳 Demo checkout | Follow a simulated asynchronous checkout flow |
-| 📦 Order history | View orders saved in the browser |
-| 📍 Tracking interface | Explore a visual order tracking experience |
-| ⭐ Reviews | Interact with the reviews interface |
-| 🌙 Dark mode | Switch between visual themes |
-| 📱 Responsive layout | Browse on desktop, tablet, or mobile |
+| Browse dishes | Explore restaurants |
+| :---: | :---: |
+| <img src="docs/screenshots/menu-desktop.png" alt="CraveRush food catalog with category filters" width="100%"> | <img src="docs/screenshots/restaurants-desktop.png" alt="CraveRush restaurant catalog" width="100%"> |
 
-## 🧭 Pages
+<details>
+<summary><strong>See the reviews screen</strong></summary>
+<br>
+<img src="docs/screenshots/reviews-desktop.png" alt="CraveRush ratings and review form" width="100%">
+</details>
 
-| Page | File |
-| --- | --- |
-| Home | `index.html` |
-| About | `about.html` |
-| Menu | `menu.html` |
-| Restaurants | `restaurants.html` |
-| Checkout | `checkout.html` |
-| Orders | `orders.html` |
-| Reviews | `reviews.html` |
+## ✨ What you can do
 
-## 🚀 Run locally
+| Discover | Order | Personalize |
+| --- | --- | --- |
+| Browse dishes and restaurants | Add items to the cart | Switch between light and dark themes |
+| Filter and sort the catalog | Apply demo offers and review totals | Save cart and order history in the browser |
+| Read and write demo reviews | Complete a simulated checkout | View a visual order tracking experience |
 
-No build step is required.
+> **Demo project:** Checkout does not charge a card or send an order to a restaurant. Tracking is a frontend simulation. Browser data stays on the device where you use the site.
+
+## 🚀 Run it locally
+
+You need a recent version of **Node.js** and npm.
 
 ```bash
 git clone https://github.com/harvir011/CraveRush.git
 cd CraveRush
+npm ci
+npm run dev
 ```
 
-Open `index.html` in your browser. For development, you can also open the folder in VS Code and launch `index.html` with the **Live Server** extension.
+Open the local URL printed by Vite, usually **http://localhost:5173**. To create a production build, run `npm run build`; to inspect that build locally, run `npm run preview`.
 
-**Live version:** [crave-rush.vercel.app](https://crave-rush.vercel.app/)
+## 🧭 Explore the pages
 
-## 🛠️ Built with
+| Page | What you will find |
+| --- | --- |
+| Home | Featured food, quick actions, and a project overview |
+| Restaurants | Restaurant cards, categories, and sorting |
+| Food Items | Dish cards and catalog filters |
+| Orders | Demo order history and tracking |
+| About Us | The CraveRush story and information |
+| Reviews | Ratings, filters, and a review form |
+| Checkout | Cart review and simulated order confirmation |
 
-- **HTML5** for page structure
-- **CSS3** for responsive layouts, styling, and animations
-- **JavaScript** for interactions and application logic
-- **Promises** for simulated asynchronous checkout
-- **localStorage** for browser-based cart and order data
-- **Vercel** for hosting
-
-## 🔄 How it works
-
-```mermaid
-flowchart LR
-    A["Discover food"] --> B["Browse menu"]
-    B --> C["Add to cart"]
-    C --> D["Review order"]
-    D --> E["Demo checkout"]
-    E --> F["Order history"]
-```
-
-## 🧠 JavaScript concepts
-
-CraveRush puts core JavaScript ideas into a practical user journey:
-
-- DOM manipulation updates menus, cart details, and feedback.
-- Form validation checks information before checkout.
-- Promises model asynchronous checkout outcomes.
-- `.then()`, `.catch()`, and `.finally()` handle results, errors, and cleanup.
-- `localStorage` keeps demo data available after refreshing the page.
-
-## 📁 Project structure
+## 🛠️ How it is built
 
 ```text
 CraveRush/
-├── assets/
-├── index.html
-├── about.html
-├── menu.html
-├── restaurants.html
-├── checkout.html
-├── orders.html
-├── reviews.html
-├── style.css
-├── app.js
-└── README.md
+├── index.html                # Vite entry page
+├── src/
+│   ├── main.jsx              # React shell and same-origin frame
+│   └── style.css             # Shell sizing
+├── public/legacy/
+│   ├── index.html            # Food discovery homepage
+│   ├── menu.html             # Food catalog
+│   ├── restaurants.html      # Restaurant catalog
+│   ├── checkout.html         # Demo checkout
+│   ├── orders.html           # Order history and tracking
+│   ├── reviews.html          # Ratings and reviews
+│   ├── about.html            # About page
+│   ├── app.js                # Catalog, cart, orders, and interactions
+│   └── style.css             # Main site design
+├── docs/screenshots/         # Real screenshots of the running app
+└── package.json
 ```
 
-## ℹ️ Project scope
-
-CraveRush is a **frontend learning project**. Checkout and payments are simulations, and browser-stored information is not synchronized across devices. There is no connected production backend, payment gateway, or live delivery service.
+The frontend uses JavaScript Promises for simulated catalog loading and checkout, and `localStorage` for data such as the cart, orders, reviews, and theme. There is no production backend, database, payment gateway, or live delivery service.
 
 ---
 
 <div align="center">
 
-### 🍟 From craving to checkout, make every bite count.
+### Hungry yet? Find your next favorite bite.
 
-[Explore CraveRush](https://crave-rush.vercel.app/) · [View the code](https://github.com/harvir011/CraveRush)
+[Open CraveRush](https://crave-rush.vercel.app/) · [Browse the source](https://github.com/harvir011/CraveRush)
 
 </div>
