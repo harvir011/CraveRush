@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+
+html,
+body,
+#root,
+.craverush-react-app {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+html,
+body {
+  overflow-y: auto;
+}
+
+.page-shell {
+  min-height: 100vh;
+}
