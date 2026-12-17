@@ -99,13 +99,13 @@ CraveRush/
 └── package.json
 ```
 
-The frontend uses JavaScript Promises for simulated catalog loading and checkout, and `localStorage` for data such as the cart, orders, reviews, and theme. There is no production backend, database, payment method (of any types) , or live delivery services.
+The frontend uses JavaScript Promises for simulated catalog loading and checkout, and `localStorage` for data such as the cart, orders, reviews, and theme. There is no production backend, database, payment method , or live delivery services.
 
 ---
 
 <div align="center">
 
-### Hungry yet? Find your next favorite bite. 
+### Hungry yet? Find your next favorite bite.
 
 [Open CraveRush](https://crave-rush.vercel.app/) · [Browse the source](https://github.com/harvir011/CraveRush)
 
